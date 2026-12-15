@@ -22,7 +22,7 @@ About two dozen specialists supported ~10,000 contributors across four Slack cha
 
 ![Flow: uncertain questions go to a specialist, and the answer feeds back into the knowledge base](flow-diagram.png)
 
-1. **Collect first.** Logged a week of questions and answers from four Slack channels and Zoom office-hours chats before building anything.
+1. **Collect first.** I ran daily Zoom office hours onboarding and training new fellows and annotators, including how to use AI tools in their work, so I saw the repeat questions firsthand. Logged a week of those Zoom chats and four Slack channels before building anything.
 2. **Build the knowledge base.** One Google Sheets row per recurring question: the question as asked, the best current answer, who gave it and when, how often it recurs, and its status (Official, Peer, Changed, Conflict, Open), drawn from specialist rulings and the project handbook.
 3. **Put confidence in the data.** Each row carries a rule: serve directly, serve with a hedge and link, or route to a human. Open, recently changed, or conflicting answers always go to a human.
 4. **Answer with Claude.** Claude matches the question to an entry, follows its rule, and cites the source, behind access gating and spend controls.
