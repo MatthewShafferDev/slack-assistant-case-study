@@ -31,6 +31,7 @@ About two dozen specialists supported ~10,000 contributors across four Slack cha
 ## Result
 
 - **~95%** of contributor questions answered without a specialist; approach adopted by another internal team
+- An estimated **~14 specialist hours saved per week** (about 300 questions a week × 95% × ~3 minutes each), or ~740 hours a year
 - **About 150** curated Q&A entries, refreshed **twice a day**
 - The top question (**~30 asks in one day**) is now answered directly
 
